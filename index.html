@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Language Translator</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="background">
+        <div class="blob blob1"></div>
+        <div class="blob blob2"></div>
+    </div>
+    <div class="container">
+        <div class="header">
+            <h1>AI Translator</h1>
+            <p>Translate text seamlessly across languages</p>
+        </div>
+        <div class="wrapper">
+            <div class="text-input">
+                <div class="input-container">
+                    <textarea spellcheck="false" class="from-text" placeholder="Enter text to translate..."></textarea>
+                    <div class="text-controls">
+                        <div class="icons">
+                            <i id="from" class="fas fa-volume-up" title="Listen"></i>
+                            <i id="from-copy" class="fas fa-copy" title="Copy"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="input-container">
+                    <textarea spellcheck="false" readonly class="to-text" placeholder="Translation will appear here..."></textarea>
+                    <div class="text-controls">
+                        <div class="icons">
+                            <i id="to" class="fas fa-volume-up" title="Listen"></i>
+                            <i id="to-copy" class="fas fa-copy" title="Copy"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <ul class="controls">
+                <li class="row from">
+                    <div class="select-wrapper">
+                        <select></select>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                </li>
+                <li class="exchange"><i class="fas fa-exchange-alt"></i></li>
+                <li class="row to">
+                    <div class="select-wrapper">
+                        <select></select>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                </li>
+            </ul>
+        </div>
+        <button class="translate-btn">
+            <span>Translate</span>
+            <i class="fas fa-arrow-right"></i>
+        </button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
